@@ -1,0 +1,5 @@
+key,value,label,source
+production,"4,884 oz","gold produced Jan 1-Aug 31 2026 from 19,014 t at 7.99 g/t","Operational update, Sep 14 2026"
+npv,C$1.05B,"after-tax NPV (5%), IRR 31.3% at US$3,500 gold; Bralorne PEA (relies heavily on Inferred)","PEA release, Sep 21 2026"
+prod,110 koz/yr,"average gold output once the mill runs; 14-year life; initial capex C$416M","PEA release, Sep 21 2026"
+resource,3.15 Moz,"Inferred at 8.73 g/t (11.23 Mt); plus 206 koz M&I at 8.91 g/t","Resource effective Dec 31 2025, in PEA release Sep 21 2026"

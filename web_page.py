@@ -1,0 +1,134 @@
+"""Build WordPress block markup for a company profile from facts/<code>/*.csv.
+Usage: python web_page.py <code> <version> <date>  -> web/<code>.html"""
+import csv, sys, html
+from pathlib import Path
+
+def rows(p):
+    with open(p, newline="") as f:
+        return list(csv.DictReader(f))
+
+def kv(p):
+    return {r["key"]: r["value"] for r in rows(p)}
+
+def e(s):
+    return html.escape(s or "", quote=False)
+
+def para(t, cls=""):
+    return f'<!-- wp:paragraph -->\n<p>{t}</p>\n<!-- /wp:paragraph -->\n'
+
+def head(t, lvl=2):
+    return f'<!-- wp:heading {{"level":{lvl}}} -->\n<h{lvl} class="wp-block-heading">{e(t)}</h{lvl}>\n<!-- /wp:heading -->\n'
+
+def linkify(s):
+    """Escape a cell; turn ' | https://...' source URLs into short links."""
+    parts = [x.strip() for x in (s or "").split(" | ")]
+    text = [e(x) for x in parts if not x.startswith("http")]
+    urls = [x for x in parts if x.startswith("http")]
+    links = " ".join(f'<a href="{html.escape(u)}">link</a>' for u in urls)
+    return " | ".join(text) + ((" · " + links) if links else "")
+
+def table(hdr, body):
+    th = "".join(f"<th>{e(h)}</th>" for h in hdr)
+    tr = "".join("<tr>" + "".join(f"<td>{linkify(c)}</td>" for c in r) + "</tr>" for r in body)
+    return ('<!-- wp:table {"className":"is-style-stripes"} -->\n<figure class="wp-block-table is-style-stripes">'
+            f'<table><thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></figure>\n<!-- /wp:table -->\n')
+
+def ul(items, ordered=False):
+    tag = "ol" if ordered else "ul"
+    attr = ' {"ordered":true}' if ordered else ""
+    li = "".join(f'<!-- wp:list-item -->\n<li>{x}</li>\n<!-- /wp:list-item -->\n' for x in items)
+    return f'<!-- wp:list{attr} -->\n<{tag} class="wp-block-list">{li}</{tag}>\n<!-- /wp:list -->\n'
+
+
+SPECIAL = {
+    "resource": ("resource_history.csv", "year", ["indicated_moz", "inferred_moz"], "Moz gold", "Resource by year"),
+    "studies": ("studies.csv", None, ["npv_cad_b"], "C$ billions", "After-tax NPV by study"),
+    "production": ("production.csv", "period", ["koz_aueq"], "koz AuEq per year", "Planned annual production"),
+    "drilling": ("drilling.csv", "period", ["metres"], "metres", "Drilling over time"),
+    "financing": ("financing.csv", "date", ["cad_m"], "C$ millions", "Money raised"),
+    "npv": ("npv.csv", None, ["npv_cad_b"], "C$ billions", "After-tax NPV at two gold prices"),
+}
+
+def fmt(v, mx):
+    if mx < 100:
+        s = f"{v:,.2f}".rstrip("0").rstrip(".")
+        return s
+    return f"{v:,.0f}"
+
+def chart_block(code):
+    d = Path("facts") / code
+    caps = rows(d / "captions.csv") if (d / "captions.csv").exists() else []
+    for cap in caps:
+        name = cap["chart"]
+        title = cap.get("title") or ""
+        unit = cap.get("unit") or ""
+        if (d / f"bars_{name}.csv").exists():
+            data = rows(d / f"bars_{name}.csv")
+            keys = list(data[0].keys())
+            lab, cols = keys[0], keys[1:]
+            labels = [r[lab].replace(" | ", " ") for r in data]
+            if not unit:
+                unit = cols[0]
+        elif name in SPECIAL and (d / SPECIAL[name][0]).exists():
+            f, lab, cols, u, t = SPECIAL[name]
+            data = rows(d / f)
+            title = title or t
+            unit = unit or u
+            if name == "studies":
+                labels = [f'{r["study"]} {r["date"]} (US${int(float(r["gold_usd"])):,} gold)' for r in data]
+            elif name == "npv":
+                labels = [f'At US${int(float(r["gold_price"])):,} gold' for r in data]
+            else:
+                labels = [r[lab] for r in data]
+        else:
+            continue
+        vals = [[float(r[c] or 0) for c in cols] for r in data]
+        mx = max(sum(v) for v in vals) or 1
+        out = [f'<div class="vgc"><h3>{e(title)}</h3><p class="sub">{e(unit)}</p>']
+        stacked = len(cols) == 2 and any("ind" in c.lower() for c in cols)
+        if len(cols) == 2 and not stacked:
+            mx = max(max(v) for v in vals) or 1
+            for l, v in zip(labels, vals):
+                for i, x in enumerate(v):
+                    nm = f"{l} ({cols[i]})"
+                    out.append(f'<div class="row"><div class="nm">{e(nm)}</div><div class="track"><div class="seg {"ind" if i == 0 else "inf"}" style="width:{x/mx*100:.1f}%"></div></div><div class="tot">{fmt(x, mx)}</div></div>')
+        else:
+            for l, v in zip(labels, vals):
+                cls0 = "inf" if "inferred" in l.lower() else "ind"
+                segs = "".join(f'<div class="seg {cls0 if i == 0 else "inf"}" style="width:{x/mx*100:.1f}%"></div>' for i, x in enumerate(v))
+                out.append(f'<div class="row"><div class="nm">{e(l)}</div><div class="track">{segs}</div><div class="tot">{fmt(sum(v), mx)}</div></div>')
+        if stacked:
+            n1, n2 = [c.replace("_moz", "").replace("_", " ").capitalize() for c in cols]
+            out.append(f'<div class="key"><span><i style="background:#0F2A1D"></i>{e(n1)}</span><span><i style="background:#A8946A"></i>{e(n2)}</span></div>')
+        out.append(f'<p class="note">{e(cap["caption"])}</p></div>')
+        return "<!-- wp:html -->\n" + "".join(out) + "\n<!-- /wp:html -->\n"
+    return ""
+
+def build(code, version, date):
+    d = Path("facts") / code
+    c = kv(d / "company.csv")
+    out = para(f'<strong>{e(c["ticker"])}</strong> · {e(c["project"])}')
+    out += para(f'<em>Stage:</em> {e(c["stage"])}')
+    out += para(f'<em>Profile {e(version)}, updated {e(date)}. Built from public company disclosures; every figure carries its source and date.</em>')
+    out += chart_block(code)
+    out += head("Key numbers")
+    out += table(["Figure", "What it is", "Source"],
+                 [[r["value"], r["label"], r["source"]] for r in rows(d / "headline.csv")])
+    out += head(c.get("table_title") or "Key facts")
+    out += table(["Item", "Detail", "Source"],
+                 [[r["item"], r["value"], r["source"]] for r in rows(d / "study.csv")])
+    out += head("What comes next (company plans)")
+    out += ul([f'<strong>{e(r["when"])}:</strong> {e(r["what"])}' for r in rows(d / "milestones.csv")])
+    out += head("Questions I'd ask management")
+    out += ul([e(r["question"]) for r in rows(d / "questions.csv")], ordered=True)
+    out += head("Sources", 3)
+    out += ul([e(r["source"]) for r in rows(d / "sources.csv")])
+    out += para(f'<em>Disclosure: {e(c["disclosure"])} Independent research from public information; not investment advice and no price targets. Items marked NOT VERIFIED could not be confirmed in a primary source.</em>')
+    return c["name"], out
+
+if __name__ == "__main__":
+    code, ver, date = sys.argv[1:4]
+    name, markup = build(code, ver, date)
+    Path("web").mkdir(exist_ok=True)
+    Path(f"web/{code}.html").write_text(markup)
+    print(name, len(markup))
