@@ -17,6 +17,8 @@ for code in sorted(os.listdir(ROOT)):
     if not os.path.isdir(folder):
         continue
     comp = os.path.join(folder, "company.csv")
+    if not os.path.exists(os.path.join(folder, "headline.csv")):
+        continue  # work in progress, not a profile yet
     if not os.path.exists(comp):
         problems.append(f"{code}: company.csv missing")
     else:
