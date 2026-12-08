@@ -1,0 +1,4 @@
+question,fact_reference,source,checked_on
+"Does the US$52M committed include the US$21M already spent, and how much of the commitments remains payable?",headline.csv: spent; committed,GoGold construction update (2026-11-23) | https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf,2026-12-08
+"With MXN 20.28/US$ used in the FS process-cost estimate, what exchange-rate sensitivity are you now using for remaining Mexican-peso costs?",study.csv: Currency,Los Ricos South FS (report 2025-02-28; effective 2025-01-14) | https://gogoldresources.com/images/uploads/files/Los_Ricos_South_FS_Feb27_2025.pdf section 21.3.5.1,2026-12-08
+What ramp-up assumptions are most important to achieving the FS average of 7.3 Moz AgEq annually in the first five years?,study.csv: Study production,GoGold Q3 2026 MD&A; FS highlights pp. 10-11 | https://gogoldresources.com/images/uploads/files/MDA_2026_Q3.pdf,2026-12-08

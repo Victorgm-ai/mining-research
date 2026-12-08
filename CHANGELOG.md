@@ -3,6 +3,8 @@
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
 ## 2026-12-08
+- Added 8 Mexico companies (`facts/vzla`, `ggd`, `ssv`, `sm`, `slvr`, `priz`, `txr`, `ktn`), each with a `next.csv` catalyst file.
+- `web_page.py` now shows `next.csv` catalysts with their window, status and conditions, and turns every source into a link.
 - Website: Map and Portfolio pages taken offline (private) for revision.
 - Project maps: 26 approximate points replaced by coordinates from NI 43-101 technical reports and government records (map images now kept private; coordinates stay in `docs/project_locations.csv`). Big One (Juggernaut) is still approximate.
 - Added `docs/mif-2027-pocket-guide.pdf`: printable 3-page guide to all 26 presenters (one key number with source, one question each, notes column).

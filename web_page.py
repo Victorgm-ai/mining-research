@@ -1,10 +1,10 @@
 """Build WordPress block markup for a company profile from facts/<code>/*.csv.
 Usage: python web_page.py <code> <version> <date>  -> web/<code>.html"""
-import csv, sys, html
+import csv, sys, html, re
 from pathlib import Path
 
 def rows(p):
-    with open(p, newline="") as f:
+    with open(p, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
 
 def kv(p):
@@ -19,13 +19,21 @@ def para(t, cls=""):
 def head(t, lvl=2):
     return f'<!-- wp:heading {{"level":{lvl}}} -->\n<h{lvl} class="wp-block-heading">{e(t)}</h{lvl}>\n<!-- /wp:heading -->\n'
 
+URL = re.compile(r"https?://[^\s;|]+")
+
 def linkify(s):
-    """Escape a cell; turn ' | https://...' source URLs into short links."""
-    parts = [x.strip() for x in (s or "").split(" | ")]
-    text = [e(x) for x in parts if not x.startswith("http")]
-    urls = [x for x in parts if x.startswith("http")]
-    links = " ".join(f'<a href="{html.escape(u)}">link</a>' for u in urls)
-    return " | ".join(text) + ((" · " + links) if links else "")
+    """Escape a cell; turn ' | https://...' source URLs into short numbered links."""
+    s = s or ""
+    urls = URL.findall(s)
+    text = URL.sub("", s)
+    text = re.sub(r"\s*\|\s*(?=;|$)", "", text)
+    text = re.sub(r"\s*\|\s*", " ", text).strip(" ;")
+    text = re.sub(r"\s*;\s*", "; ", text)
+    if not urls:
+        return e(text)
+    n = len(urls)
+    links = " ".join(f'<a href="{html.escape(u)}">{"link" if n == 1 else f"link {i+1}"}</a>' for i, u in enumerate(urls))
+    return e(text) + " · " + links
 
 def table(hdr, body):
     th = "".join(f"<th>{e(h)}</th>" for h in hdr)
@@ -117,12 +125,24 @@ def build(code, version, date):
     out += head(c.get("table_title") or "Key facts")
     out += table(["Item", "Detail", "Source"],
                  [[r["item"], r["value"], r["source"]] for r in rows(d / "study.csv")])
-    out += head("What comes next (company plans)")
-    out += ul([f'<strong>{e(r["when"])}:</strong> {e(r["what"])}' for r in rows(d / "milestones.csv")])
+    if (d / "next.csv").exists():
+        out += head("What comes next (company plans)")
+        items = []
+        for r in rows(d / "next.csv"):
+            st = r.get("status", "")
+            st = st if "NOT VERIFIED" in st else st.capitalize()
+            cond = f' <em>{e(st)}. {e(r.get("conditions", ""))}</em>' if st else ""
+            items.append(f'<strong>{e(r["when"])}:</strong> {e(r["catalyst"])}.{cond} {linkify(r.get("source", ""))}')
+        out += ul(items)
+        out += head("Recent milestones", 3)
+        out += ul([f'<strong>{e(r["when"])}:</strong> {e(r["what"])}' + (f' {linkify(r["source"])}' if r.get("source") else "") for r in rows(d / "milestones.csv")])
+    else:
+        out += head("What comes next (company plans)")
+        out += ul([f'<strong>{e(r["when"])}:</strong> {e(r["what"])}' for r in rows(d / "milestones.csv")])
     out += head("Questions I'd ask management")
     out += ul([e(r["question"]) for r in rows(d / "questions.csv")], ordered=True)
     out += head("Sources", 3)
-    out += ul([e(r["source"]) for r in rows(d / "sources.csv")])
+    out += ul([linkify(r["source"]) for r in rows(d / "sources.csv")])
     out += para(f'<em>Disclosure: {e(c["disclosure"])} Independent research from public information; not investment advice and no price targets. Items marked NOT VERIFIED could not be confirmed in a primary source.</em>')
     return c["name"], out
 
