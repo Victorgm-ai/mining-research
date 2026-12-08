@@ -23,8 +23,6 @@ def company(code):
 events = []
 for nx in sorted(F.glob("*/next.csv")):
     code = nx.parent.name
-    if code == "gcc":
-        continue
     name, ticker = company(code)
     for r in rows(nx):
         start = r.get("window_start") or ""
