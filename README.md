@@ -17,6 +17,7 @@ By [Víctor González, FMVA](https://www.linkedin.com/in/victorgmondragon/) · V
 | `web_page.py` | Builds the website page for a company from its facts folder. |
 | `tools/check_facts.py` | Checks that every figure has a dated source; runs automatically on every change. |
 | `docs/DATA_DICTIONARY.md` | What each file and column means. |
+| `docs/project_locations.csv` | Project coordinates for the map, with the document each comes from. |
 | `CHANGELOG.md` | Every published change, newest first. |
 
 Changes are listed in [CHANGELOG.md](CHANGELOG.md), and each commit names the source behind a correction. Dated snapshots are published as [Releases](https://github.com/Victorgm-ai/mining-research/releases).
