@@ -3,6 +3,7 @@
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
 ## 2026-12-08
+- Added `docs/mif-2027-pocket-guide.pdf`: printable 3-page guide to all 26 presenters (one key number with source, one question each, notes column).
 - Added `tools/check_facts.py` and an automatic check: every figure in `headline.csv` and `study.csv` must have a source with a date, or the change cannot be merged.
 - Added `docs/DATA_DICTIONARY.md` describing every file and column.
 - Website: new [Methodology and independence](https://victorgmondragon.com/methodology/) and [Corrections](https://victorgmondragon.com/corrections/) pages; [Portfolio tracker](https://victorgmondragon.com/portfolio/) made public (Beta).
