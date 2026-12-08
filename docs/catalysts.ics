@@ -5,7 +5,7 @@ X-WR-CALNAME:Junior mining catalysts
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:ggd-20261001-0@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:GoGold Resources Inc.: Cominvi mobilization (Q4 2026 window)
@@ -14,7 +14,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:txr-20261201-1@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Torex Resources Inc.: Media Luna North first production (Year-end 2026 window)
@@ -23,7 +23,7 @@ URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
 UID:sm-20261219-2@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Sierra Madre Gold and Silver Ltd.: First 25% contractual escrow release for Del Toro consideration shares (2026-12-19 window)
@@ -32,7 +32,7 @@ URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270101-3@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources Inc.: Powerline installation starts (Q1 2027 window)
@@ -41,7 +41,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270101-4@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources Inc.: Foundation concrete works (January 2027 window)
@@ -50,7 +50,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270101-5@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources Inc.: Portal works and ramp blasting (January 2027 window)
@@ -59,7 +59,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270101-6@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources Inc.: Paste-plant construction starts (January 2027 window)
@@ -68,7 +68,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:sm-20270101-7@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Sierra Madre Gold and Silver Ltd.: First East District assays (Q1 2027 window)
@@ -77,7 +77,7 @@ URL:https://sierramadregoldandsilver.com/read/auto-news-1794954142
 END:VEVENT
 BEGIN:VEVENT
 UID:ssv-20270101-8@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Southern Silver Exploration Corp.: Santacruz acquisition closing (Q1 2027 window)
@@ -86,7 +86,7 @@ URL:https://southernsilverexploration.com/news/2026/santacruz-silver-to-acquire-
 END:VEVENT
 BEGIN:VEVENT
 UID:txr-20270101-9@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Torex Resources Inc.: Morelos plant debottlenecking starts\; benefits expected late 2027 (2027 window)
@@ -95,7 +95,7 @@ URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270301-10@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:GoGold Resources Inc.: Main/Abra slope stabilization and mining (March 2027 window)
@@ -104,7 +104,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ssv-20270301-11@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Southern Silver Exploration Corp.: Southern Silver shareholder meeting (March 2027 window)
@@ -113,7 +113,7 @@ URL:https://southernsilverexploration.com/news/2026/santacruz-silver-to-acquire-
 END:VEVENT
 BEGIN:VEVENT
 UID:txr-20270301-12@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Torex Resources Inc.: Year-end reserve and resource update (March 2027 window)
@@ -122,7 +122,7 @@ URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
 UID:sm-20270401-13@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Sierra Madre Gold and Silver Ltd.: Dry-stack filter plant delivery (April 2027 window)
@@ -131,7 +131,7 @@ URL:https://sierramadregoldandsilver.com/read/auto-news-1794954142
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270501-14@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GoGold Resources Inc.: SAG mill arrives at site (May 2027 window)
@@ -140,7 +140,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:sm-20270619-15@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Sierra Madre Gold and Silver Ltd.: Second 25% contractual escrow release (2027-06-19 window)
@@ -149,7 +149,7 @@ URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
 UID:slvr-20271201-16@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Silver Tiger Metals Inc.: Commissioning and first pour at El Tigre Stockwork (December 2027 window)
@@ -158,7 +158,7 @@ URL:https://silvertigermetals.com/files/Silver_Tiger_-_NR_-_2026_10_20_-_Final.p
 END:VEVENT
 BEGIN:VEVENT
 UID:sm-20271219-17@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20271219
 DTEND;VALUE=DATE:20271220
 SUMMARY:Sierra Madre Gold and Silver Ltd.: Third 25% contractual escrow release (2027-12-19 window)
@@ -167,7 +167,7 @@ URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20280101-18@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:GoGold Resources Inc.: Plant commissioning starts (January 2028 window)
@@ -176,7 +176,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:txr-20280101-19@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Torex Resources Inc.: Decision on a possible further plant expansion (Early 2028 window)
@@ -185,7 +185,7 @@ URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20280401-20@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20280401
 DTEND;VALUE=DATE:20280402
 SUMMARY:GoGold Resources Inc.: First silver pour (Q2 2028 window)
@@ -194,7 +194,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:sm-20280619-21@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20280619
 DTEND;VALUE=DATE:20280620
 SUMMARY:Sierra Madre Gold and Silver Ltd.: Final 25% contractual escrow release (2028-06-19 window)
@@ -203,7 +203,7 @@ URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
 UID:vzla-20280701-22@victorgmondragon.com
-DTSTAMP:20261208T204340Z
+DTSTAMP:20261208T204350Z
 DTSTART;VALUE=DATE:20280701
 DTEND;VALUE=DATE:20280702
 SUMMARY:Vizsla Silver Corp.: First silver production (H2 2028 window)
