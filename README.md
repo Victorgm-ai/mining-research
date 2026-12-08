@@ -4,7 +4,7 @@
 
 Independent research on 26 junior mining companies presenting at the **Metals Investor Forum** (Vancouver, January 22–23, 2027). Each company gets a one-page profile built only from what the company has filed or published, with a source and a date next to every figure.
 
-**Read it on the website:** [victorgmondragon.com/mif-2027](https://victorgmondragon.com/mif-2027/) · [Company Explorer](https://victorgmondragon.com/mif-2027/explorer/)
+**Read it on the website:** [Profiles](https://victorgmondragon.com/mif-2027/) · [Company Explorer](https://victorgmondragon.com/mif-2027/explorer/) · [Project map](https://victorgmondragon.com/map/) · [Portfolio tracker](https://victorgmondragon.com/portfolio/) · [Methodology](https://victorgmondragon.com/methodology/) · [Corrections](https://victorgmondragon.com/corrections/)
 
 By [Víctor González, FMVA](https://www.linkedin.com/in/victorgmondragon/) · Vancouver. Personal research, not investment advice.
 
@@ -15,8 +15,15 @@ By [Víctor González, FMVA](https://www.linkedin.com/in/victorgmondragon/) · V
 | `facts/<code>/` | The data behind each profile, as CSV files: key numbers, study facts, milestones, questions for management and sources. Every figure has a source and a date. |
 | `profiles/` | One-page PDF profile per company (version of Dec 6, 2026). |
 | `web_page.py` | Builds the website page for a company from its facts folder. |
+| `tools/check_facts.py` | Checks that every figure has a dated source; runs automatically on every change. |
+| `docs/DATA_DICTIONARY.md` | What each file and column means. |
+| `CHANGELOG.md` | Every published change, newest first. |
 
-The commit history is the change log: when a figure is corrected, the commit names the new source.
+Changes are listed in [CHANGELOG.md](CHANGELOG.md), and each commit names the source behind a correction. Dated snapshots are published as [Releases](https://github.com/Victorgm-ai/mining-research/releases).
+
+## How to cite
+
+Junior Mining Research (2026). *Metals Investor Forum 2027: sourced company profiles*, release v2026.12. https://github.com/Victorgm-ai/mining-research
 
 ## The standard
 

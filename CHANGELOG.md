@@ -1,0 +1,15 @@
+# Changelog
+
+Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
+
+## 2026-12-08
+- Added `tools/check_facts.py` and an automatic check: every figure in `headline.csv` and `study.csv` must have a source with a date, or the change cannot be merged.
+- Added `docs/DATA_DICTIONARY.md` describing every file and column.
+- Website: new [Methodology and independence](https://victorgmondragon.com/methodology/) and [Corrections](https://victorgmondragon.com/corrections/) pages; [Portfolio tracker](https://victorgmondragon.com/portfolio/) made public (Beta).
+
+## 2026-12-07
+- First public release: 26 Metals Investor Forum (January 2027) profiles, facts files and PDFs.
+- Amarc Resources: new trend length shows both company figures (about 12 km, Nov 12, 2026; about 10 km, Dec 3, 2026).
+- Bunker Hill Silver: Silver47 transaction closing date corrected to Nov 6, 2026 (company Form 10-Q).
+- 19 profiles: study and headline sources now carry dates and links.
+- Project maps added (`docs/map-*.png`).
