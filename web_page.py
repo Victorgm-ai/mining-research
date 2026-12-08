@@ -127,13 +127,20 @@ def build(code, version, date):
                  [[r["item"], r["value"], r["source"]] for r in rows(d / "study.csv")])
     if (d / "next.csv").exists():
         out += head("What comes next (company plans)")
+        nx = rows(d / "next.csv")
+        conds = [r.get("conditions", "") for r in nx]
+        common = max(set(conds), key=conds.count) if len(nx) > 2 and conds.count(max(set(conds), key=conds.count)) > 2 else None
         items = []
-        for r in rows(d / "next.csv"):
+        for r in nx:
             st = r.get("status", "")
-            st = st if "NOT VERIFIED" in st else st.capitalize()
-            cond = f' <em>{e(st)}. {e(r.get("conditions", ""))}</em>' if st else ""
+            st = st[0] + st[1:].lower().replace("not verified", "NOT VERIFIED") if st else ""
+            cx = "" if r.get("conditions", "") == common else (" " + r.get("conditions", ""))
+            cond = f' <em>{e(st)}.{e(cx)}</em>' if st else ""
             items.append(f'<strong>{e(r["when"])}:</strong> {e(r["catalyst"])}.{cond} {linkify(r.get("source", ""))}')
         out += ul(items)
+        if common:
+            out += f'<!-- wp:paragraph {{"fontSize":"small"}} -->\n<p class="has-small-font-size"><em>{e(common)}</em></p>\n<!-- /wp:paragraph -->\n'
+
         out += head("Recent milestones", 3)
         out += ul([f'<strong>{e(r["when"])}:</strong> {e(r["what"])}' + (f' {linkify(r["source"])}' if r.get("source") else "") for r in rows(d / "milestones.csv")])
     else:
