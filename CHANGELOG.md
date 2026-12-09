@@ -2,6 +2,10 @@
 
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
+## 2026-12-09
+- Deep learning in mining page taken offline; About page simplified.
+- Catalyst files for all 26 MIF companies; calendar page lists 50 events.
+
 ## 2026-12-08
 - Website: published the Mexico hub (/mexico/), 8 Mexico profiles and the catalyst calendar (/calendar/).
 - Added 8 Mexico companies (`facts/vzla`, `ggd`, `ssv`, `sm`, `slvr`, `priz`, `txr`, `ktn`), each with a `next.csv` catalyst file.
