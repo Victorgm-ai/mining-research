@@ -36,7 +36,7 @@ for nx in sorted(F.glob("*/next.csv")):
         url = (re.findall(r"https?://[^\s;|]+", r.get("source", "")) or [""])[0]
         events.append(dict(code=code, name=name, ticker=ticker, when=r["when"], start=start, end=end,
                            catalyst=r["catalyst"], status=r.get("status", ""), conditions=r.get("conditions", ""), url=url))
-events.sort(key=lambda x: (x["start"], x["name"]))
+events.sort(key=lambda x: (x["start"], x["end"], x["name"]))
 
 def esc(s):
     return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", " ")
