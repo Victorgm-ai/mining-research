@@ -18,7 +18,9 @@ def rows(p):
 
 def company(code):
     kv = {r["key"]: r["value"] for r in rows(F / code / "company.csv")}
-    return kv.get("name", code), kv.get("ticker", "")
+    name = re.sub(r"\s*\(formerly[^)]*\)", "", kv.get("name", code))
+    name = re.sub(r",?\s+(Inc\.|Corp\.|Corporation|Ltd\.|Limited)$", "", name)
+    return name, kv.get("ticker", "")
 
 events = []
 for nx in sorted(F.glob("*/next.csv")):
@@ -58,8 +60,8 @@ with open(ROOT / "docs" / "catalysts.csv", "w", newline="", encoding="utf-8") as
     w.writeheader(); w.writerows(events)
 
 e = lambda s: html.escape(s or "", quote=False)
-tr = "".join(f"<tr><td>{e(ev['when'])}</td><td>{e(ev['name'])}</td><td>{e(ev['catalyst'])}</td><td>{e(ev['status'].capitalize() if 'NOT VERIFIED' not in ev['status'] else ev['status'])}</td><td><a href=\"{html.escape(ev['url'])}\">source</a></td></tr>" for ev in events)
-page = (f'<!-- wp:paragraph -->\n<p>Upcoming events that the companies we cover have announced themselves: study results, construction milestones, first production, deal closings. Listed {len(events)} events from today; updated {today.isoformat()}.</p>\n<!-- /wp:paragraph -->\n'
+tr = "".join(f"<tr><td>{e(ev['when'])}</td><td>{e(ev['name'])}</td><td>{e(ev['catalyst'])}</td><td>{e(ev['status'][:1].upper() + ev['status'][1:].lower().replace('not verified', 'NOT VERIFIED'))}</td><td><a href=\"{html.escape(ev['url'])}\">source</a></td></tr>" for ev in events)
+page = (f'<!-- wp:paragraph -->\n<p>Upcoming events that the companies we cover have announced themselves: resource updates, studies, construction milestones, first production, deal closings. Listed {len(events)} events from today; updated {today.isoformat()}.</p>\n<!-- /wp:paragraph -->\n'
         '<!-- wp:paragraph -->\n<p><strong>Add it to your calendar:</strong> subscribe to <a href="https://raw.githubusercontent.com/Victorgm-ai/mining-research/main/docs/catalysts.ics">catalysts.ics</a> in Google, Apple or Outlook calendar. Each event sits on the first day of the announced window.</p>\n<!-- /wp:paragraph -->\n'
         '<!-- wp:table {"className":"is-style-stripes"} -->\n<figure class="wp-block-table is-style-stripes"><table><thead><tr><th>Window</th><th>Company</th><th>Catalyst</th><th>Status</th><th>Source</th></tr></thead>'
         f'<tbody>{tr}</tbody></table></figure>\n<!-- /wp:table -->\n'
