@@ -5,7 +5,7 @@ X-WR-CALNAME:Junior mining catalysts
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:aumb-20261001-0@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:1911 Gold: Global mineral resource update (True North and Ogama-Rockland) (Q4 2026 window)
@@ -14,7 +14,7 @@ URL:https://www.stockwatch.com/News/Item/Z-C!AUMB-3824333/C/AUMB
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20261001-1@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:GoGold Resources: Cominvi mobilization (Q4 2026 window)
@@ -23,7 +23,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:pgld-20261001-2@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:P2 Gold: Updated Gabbs mineral resource estimate (Q4 2026 window)
@@ -32,7 +32,7 @@ URL:https://www.placera.se/pressmeddelanden/p2-gold-inc-common-shares-p2-gold-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:azm-20261130-3@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Azimut Exploration: About 14 holes (~2\,100 m) of the 7\,000 m Wabamisk program (By year-end 2026 window)
@@ -41,7 +41,7 @@ URL:https://www.bnnbloomberg.ca/press-releases/2026/11/30/azimut-starts-7000-met
 END:VEVENT
 BEGIN:VEVENT
 UID:bnkr-20261201-4@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Bunker Hill Silver: Commercial production (90 days at more than 65% of 1\,800 t/d) (End of 2026 window)
@@ -50,7 +50,7 @@ URL:https://bunkerhillmining.com/news-and-media/news-releases/bunker-hill-ships-
 END:VEVENT
 BEGIN:VEVENT
 UID:txr-20261201-5@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Torex Resources: Media Luna North first production (Year-end 2026 window)
@@ -59,7 +59,7 @@ URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
 UID:sm-20261219-6@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Sierra Madre Gold and Silver: First 25% contractual escrow release for Del Toro consideration shares (2026-12-19 window)
@@ -68,7 +68,7 @@ URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270101-7@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources: Foundation concrete works (January 2027 window)
@@ -77,7 +77,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270101-8@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources: Portal works and ramp blasting (January 2027 window)
@@ -86,7 +86,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ggd-20270101-9@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources: Paste-plant construction starts (January 2027 window)
@@ -95,7 +95,7 @@ URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:azm-20270101-10@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Azimut Exploration: Remaining Wabamisk drilling of the 7\,000 m program (Winter 2027 window)
@@ -103,8 +103,17 @@ DESCRIPTION:Company target. 'Winter 2027' encoded as Jan–Mar. Source: https://
 URL:https://www.bnnbloomberg.ca/press-releases/2026/11/30/azimut-starts-7000-metre-drilling-program-at-wabamisk
 END:VEVENT
 BEGIN:VEVENT
-UID:ggd-20270101-11@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:gtc-20270101-11@victorgmondragon.com
+DTSTAMP:20261209T070316Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Getty Copper: Further drill results from the fall 2026 program (Q1 2027 window)
+DESCRIPTION:Company target.  Source: https://investingnews.com/getty-drills-141m-of-0-50-cu-from-26m-depth-at-getty-south/ Independent research\; not investment advice.
+URL:https://investingnews.com/getty-drills-141m-of-0-50-cu-from-26m-depth-at-getty-south/
+END:VEVENT
+BEGIN:VEVENT
+UID:ggd-20270101-12@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GoGold Resources: Powerline installation starts (Q1 2027 window)
@@ -112,8 +121,8 @@ DESCRIPTION:COMPANY TARGET. Forward-looking schedule. Bounds encode the announce
 URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:kdk-20270101-12@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:kdk-20270101-13@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Kodiak Copper: Updated MPD mineral resource estimate including 2026 drilling (Q1 2027 window)
@@ -121,8 +130,8 @@ DESCRIPTION:Company target. Exact date not announced. Source: https://www.stockw
 URL:https://www.stockwatch.com/News/Item/Z-C!KDK-3777423/C/KDK
 END:VEVENT
 BEGIN:VEVENT
-UID:pgld-20270101-13@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:pgld-20270101-14@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:P2 Gold: Gabbs feasibility study (Q1 2027 window)
@@ -130,8 +139,8 @@ DESCRIPTION:Company target. Built on the updated resource\; permitting remains t
 URL:https://www.placera.se/pressmeddelanden/p2-gold-inc-common-shares-p2-gold-car-body-zone-metallurgy-and-drill-results-support-plans-to-accelerate-mining-and-cash-flow-gabbs-project-update-20260825
 END:VEVENT
 BEGIN:VEVENT
-UID:sm-20270101-14@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:sm-20270101-15@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Sierra Madre Gold and Silver: First East District assays (Q1 2027 window)
@@ -139,8 +148,8 @@ DESCRIPTION:COMPANY TARGET. Quarter bounds\; no exact publication date announced
 URL:https://sierramadregoldandsilver.com/read/auto-news-1794954142
 END:VEVENT
 BEGIN:VEVENT
-UID:soi-20270101-15@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:soi-20270101-16@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Sirios Mining: Phase 2 drilling at Cheechoo (at least 10\,000 m) (Q1 2027 window)
@@ -148,8 +157,8 @@ DESCRIPTION:Company target. Targeting and timing depend on phase 1 results. Sour
 URL:https://www.barchart.com/story/news/1088598/sirios-announces-its-fully-funded-2026-exploration-program
 END:VEVENT
 BEGIN:VEVENT
-UID:ssv-20270101-16@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:ssv-20270101-17@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Southern Silver Exploration: Santacruz acquisition closing (Q1 2027 window)
@@ -157,8 +166,8 @@ DESCRIPTION:COMPANY EXPECTATION\; CONDITIONAL. Shareholder\, court and regulator
 URL:https://southernsilverexploration.com/news/2026/santacruz-silver-to-acquire-southern-silver-creating-a-growth-oriented-latin-american-silver-producer/
 END:VEVENT
 BEGIN:VEVENT
-UID:smn-20270101-17@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:smn-20270101-18@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Sun Summit Minerals: Inaugural mineral resource estimate for the JD project (Creek and Finn zones) (Q1 2027 window)
@@ -166,8 +175,17 @@ DESCRIPTION:Company target. Exact date not announced. Source: https://resourcewo
 URL:https://resourceworld.com/?p=104139
 END:VEVENT
 BEGIN:VEVENT
-UID:aumb-20270101-18@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:tsk-20270101-19@victorgmondragon.com
+DTSTAMP:20261209T070316Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Talisker Resources: Fourth drill rig added at Bralorne (Q1 2027 window)
+DESCRIPTION:Company target.  Source: https://www.bnnbloomberg.ca/press-releases/2026/09/14/talisker-provides-2026-operational-update/ Independent research\; not investment advice.
+URL:https://www.bnnbloomberg.ca/press-releases/2026/09/14/talisker-provides-2026-operational-update/
+END:VEVENT
+BEGIN:VEVENT
+UID:aumb-20270101-20@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:1911 Gold: Production start at True North (H1 2027 window)
@@ -175,8 +193,8 @@ DESCRIPTION:Company target. Stated in the Feb 2026 PEA release\; no production d
 URL:https://www.barchart.com/story/news/126473/1911-gold-delivers-positive-pea-for-true-north-highlighting-robust-economics-with-low-capital-intensity-and-high-returns
 END:VEVENT
 BEGIN:VEVENT
-UID:soi-20270101-19@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:soi-20270101-21@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Sirios Mining: First Cheechoo PEA (H1 2027 window)
@@ -184,8 +202,17 @@ DESCRIPTION:Company target. Depends on the updated resource estimate. Source: ht
 URL:https://www.barchart.com/story/news/1088598/sirios-announces-its-fully-funded-2026-exploration-program
 END:VEVENT
 BEGIN:VEVENT
-UID:tau-20270101-20@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:gtc-20270101-22@victorgmondragon.com
+DTSTAMP:20261209T070316Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Getty Copper: Mineral resource estimate for Getty South and Getty North (2027 window)
+DESCRIPTION:Company target. Company objective\; exact timing not announced. Source: https://www.newsfilecorp.com/release/314136/ Independent research\; not investment advice.
+URL:https://www.newsfilecorp.com/release/314136/
+END:VEVENT
+BEGIN:VEVENT
+UID:tau-20270101-23@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Thesis Gold & Silver: Lawyers-Ranch feasibility study (Before end of 2027 window)
@@ -193,8 +220,8 @@ DESCRIPTION:Company target. Environmental assessment continues in parallel. Sour
 URL:https://investingnews.com/thesis-gold-silver-commences-2026-exploration-and-project-advancement-programs-at-lawyers-ranch-project/
 END:VEVENT
 BEGIN:VEVENT
-UID:txr-20270101-21@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:txr-20270101-24@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Torex Resources: Morelos plant debottlenecking starts\; benefits expected late 2027 (2027 window)
@@ -202,8 +229,8 @@ DESCRIPTION:COMPANY TARGET. Year bounds\; no exact dates. Source: https://torex.
 URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
-UID:soi-20270110-22@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:soi-20270110-25@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Sirios Mining: Updated Cheechoo mineral resource estimate (Mid-January 2027 window)
@@ -211,8 +238,8 @@ DESCRIPTION:Company target. Exact date not announced. Source: https://investingn
 URL:https://investingnews.com/sirios-continues-to-expand-gold-mineralization-at-cheechoo-with-an-intercept-of-1-09-g-t-au-over-70-5-m/
 END:VEVENT
 BEGIN:VEVENT
-UID:ggd-20270301-23@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:ggd-20270301-26@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:GoGold Resources: Main/Abra slope stabilization and mining (March 2027 window)
@@ -220,8 +247,8 @@ DESCRIPTION:COMPANY TARGET. Forward-looking schedule. Bounds encode the announce
 URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ssv-20270301-24@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:ssv-20270301-27@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Southern Silver Exploration: Southern Silver shareholder meeting (March 2027 window)
@@ -229,8 +256,8 @@ DESCRIPTION:COMPANY EXPECTATION. Exact date not announced\; bounds represent the
 URL:https://southernsilverexploration.com/news/2026/santacruz-silver-to-acquire-southern-silver-creating-a-growth-oriented-latin-american-silver-producer/
 END:VEVENT
 BEGIN:VEVENT
-UID:txr-20270301-25@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:txr-20270301-28@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Torex Resources: Year-end reserve and resource update (March 2027 window)
@@ -238,8 +265,8 @@ DESCRIPTION:COMPANY TARGET. Month bounds\; no exact date announced. Source: http
 URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
-UID:sm-20270401-26@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:sm-20270401-29@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Sierra Madre Gold and Silver: Dry-stack filter plant delivery (April 2027 window)
@@ -247,8 +274,8 @@ DESCRIPTION:COMPANY TARGET. Estimated delivery month\; not commissioning. Source
 URL:https://sierramadregoldandsilver.com/read/auto-news-1794954142
 END:VEVENT
 BEGIN:VEVENT
-UID:ggd-20270501-27@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:ggd-20270501-30@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GoGold Resources: SAG mill arrives at site (May 2027 window)
@@ -256,8 +283,8 @@ DESCRIPTION:COMPANY TARGET. Forward-looking schedule. Bounds encode the announce
 URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:sm-20270619-28@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:sm-20270619-31@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:Sierra Madre Gold and Silver: Second 25% contractual escrow release (2027-06-19 window)
@@ -265,8 +292,17 @@ DESCRIPTION:ANNOUNCED CONTRACTUAL DATE. Release eligibility does not imply a sal
 URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
-UID:slvr-20271201-29@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:tuf-20270901-32@victorgmondragon.com
+DTSTAMP:20261209T070316Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Honey Badger Silver: Phase 2 plant commissioning at PC Silver (proof of concept)\, with a 28-day pilot test into January 2028 (Late 2027 window)
+DESCRIPTION:Company target. Subject to engineering\, capital allocation\, permitting\, supporting infrastructure and financing. Source: https://investingnews.com/honey-badger-silver-receives-positive-mill-restart-assessment-for-pc-silver-mine/ Independent research\; not investment advice.
+URL:https://investingnews.com/honey-badger-silver-receives-positive-mill-restart-assessment-for-pc-silver-mine/
+END:VEVENT
+BEGIN:VEVENT
+UID:slvr-20271201-33@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Silver Tiger Metals: Commissioning and first pour at El Tigre Stockwork (December 2027 window)
@@ -274,8 +310,8 @@ DESCRIPTION:COMPANY TARGET. Forward-looking\; month bounds are the announced win
 URL:https://silvertigermetals.com/files/Silver_Tiger_-_NR_-_2026_10_20_-_Final.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:sm-20271219-30@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:sm-20271219-34@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20271219
 DTEND;VALUE=DATE:20271220
 SUMMARY:Sierra Madre Gold and Silver: Third 25% contractual escrow release (2027-12-19 window)
@@ -283,8 +319,8 @@ DESCRIPTION:ANNOUNCED CONTRACTUAL DATE. Release eligibility does not imply a sal
 URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
-UID:ggd-20280101-31@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:ggd-20280101-35@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:GoGold Resources: Plant commissioning starts (January 2028 window)
@@ -292,8 +328,8 @@ DESCRIPTION:COMPANY TARGET. Forward-looking schedule. Bounds encode the announce
 URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:txr-20280101-32@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:txr-20280101-36@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Torex Resources: Decision on a possible further plant expansion (Early 2028 window)
@@ -301,8 +337,8 @@ DESCRIPTION:COMPANY TARGET. 'Early 2028' encoded as Jan–Apr\; not a commitment
 URL:https://torex.com/torex-resources-reports-q3-2026-results-17798/
 END:VEVENT
 BEGIN:VEVENT
-UID:mfg-20280101-33@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:mfg-20280101-37@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Mayfair Gold: Permits needed for a construction decision under Ontario's 1P1P framework (2028 window)
@@ -310,8 +346,8 @@ DESCRIPTION:Company target. 'As early as 2028'\; permitting outcome NOT VERIFIED
 URL:https://finviz.com/news/412957/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework
 END:VEVENT
 BEGIN:VEVENT
-UID:mfg-20280101-34@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:mfg-20280101-38@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
 SUMMARY:Mayfair Gold: Construction start at Fenn-Gib (2028 window)
@@ -319,8 +355,8 @@ DESCRIPTION:Company target. Depends on permits and financing\; no construction d
 URL:https://www.barchart.com/story/news/2180913/mayfair-gold-continues-to-build-project-team-with-addition-of-director-of-projects
 END:VEVENT
 BEGIN:VEVENT
-UID:ggd-20280401-35@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:ggd-20280401-39@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20280401
 DTEND;VALUE=DATE:20280402
 SUMMARY:GoGold Resources: First silver pour (Q2 2028 window)
@@ -328,8 +364,8 @@ DESCRIPTION:COMPANY TARGET. Forward-looking schedule. Bounds encode the announce
 URL:https://gogoldresources.com/images/uploads/files/2026_11_23_LRS_Update.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:sm-20280619-36@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:sm-20280619-40@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20280619
 DTEND;VALUE=DATE:20280620
 SUMMARY:Sierra Madre Gold and Silver: Final 25% contractual escrow release (2028-06-19 window)
@@ -337,8 +373,17 @@ DESCRIPTION:ANNOUNCED CONTRACTUAL DATE. Release eligibility does not imply a sal
 URL:https://sierramadregoldandsilver.com/read/auto-news-1782126016
 END:VEVENT
 BEGIN:VEVENT
-UID:vzla-20280701-37@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:tuf-20280701-41@victorgmondragon.com
+DTSTAMP:20261209T070316Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:Honey Badger Silver: Process plant restart completed (consultant's preliminary schedule) (July 2028 window)
+DESCRIPTION:Company target. Subject to supporting infrastructure\; not a production decision. Source: https://investingnews.com/honey-badger-silver-receives-positive-mill-restart-assessment-for-pc-silver-mine/ Independent research\; not investment advice.
+URL:https://investingnews.com/honey-badger-silver-receives-positive-mill-restart-assessment-for-pc-silver-mine/
+END:VEVENT
+BEGIN:VEVENT
+UID:vzla-20280701-42@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20280701
 DTEND;VALUE=DATE:20280702
 SUMMARY:Vizsla Silver: First silver production (H2 2028 window)
@@ -346,8 +391,8 @@ DESCRIPTION:COMPANY TARGET\; CONDITIONAL. Permitting\, security readiness\, cons
 URL:https://vizslasilvercorp.com/vizsla-silver-provides-update-on-panuco-project-development/
 END:VEVENT
 BEGIN:VEVENT
-UID:mfg-20300101-38@victorgmondragon.com
-DTSTAMP:20261209T070145Z
+UID:mfg-20300101-43@victorgmondragon.com
+DTSTAMP:20261209T070316Z
 DTSTART;VALUE=DATE:20300101
 DTEND;VALUE=DATE:20300102
 SUMMARY:Mayfair Gold: Initial production at Fenn-Gib (2030 window)
