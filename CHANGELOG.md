@@ -3,6 +3,11 @@
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
 ## 2026-12-10
+- Catalyst updates from releases Dec 7-9: Endurance (Q1 2027 resource update, 2027 PEA), Bunker Hill (Red Mountain results pending), Thesis (feasibility study 2027), Sirios, Honey Badger (Q1 2027 resource with germanium), Azimut, White Gold.
+- Talisker: Bralorne PEA marked completed (published Sep 21 2026).
+- Website: 'What comes next' updated on 9 profile pages; calendar page refreshed (32 events).
+
+## 2026-12-10
 - Website: Mexico section (hub and 8 profiles) made private on Dec 9 to keep the site focused on the Metals Investor Forum; menu and home page updated.
 - Catalyst calendar and `docs/catalysts.ics` feed now leave out the 8 Mexico companies (`HIDDEN` set in `tools/calendar.py`); 27 events listed. Their `facts/` files are unchanged.
 
