@@ -2,6 +2,10 @@
 
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
+## 2026-12-10
+- Website: Mexico section (hub and 8 profiles) made private on Dec 9 to keep the site focused on the Metals Investor Forum; menu and home page updated.
+- Catalyst calendar and `docs/catalysts.ics` feed now leave out the 8 Mexico companies (`HIDDEN` set in `tools/calendar.py`); 27 events listed. Their `facts/` files are unchanged.
+
 ## 2026-12-09
 - Deep learning in mining page taken offline; About page simplified.
 - Catalyst files for all 26 MIF companies; calendar page lists 50 events.

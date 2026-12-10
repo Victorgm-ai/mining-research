@@ -12,6 +12,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 F = ROOT / "facts"
 today = datetime.date.today()
 
+# Companies kept out of the public calendar and feed while their section is private on the site.
+# Mexico coverage was hidden on Dec 9, 2026; delete codes from this set to publish them again.
+HIDDEN = {"ggd", "ktn", "priz", "slvr", "sm", "ssv", "txr", "vzla"}
+
 def rows(p):
     with open(p, newline="", encoding="utf-8") as f:
         return list(csv.DictReader(f))
@@ -25,6 +29,8 @@ def company(code):
 events = []
 for nx in sorted(F.glob("*/next.csv")):
     code = nx.parent.name
+    if code in HIDDEN:
+        continue
     name, ticker = company(code)
     for r in rows(nx):
         start = r.get("window_start") or ""
@@ -61,7 +67,7 @@ with open(ROOT / "docs" / "catalysts.csv", "w", newline="", encoding="utf-8") as
 
 e = lambda s: html.escape(s or "", quote=False)
 tr = "".join(f"<tr><td>{e(ev['when'])}</td><td>{e(ev['name'])}</td><td>{e(ev['catalyst'])}</td><td>{e(ev['status'][:1].upper() + ev['status'][1:].lower().replace('not verified', 'NOT VERIFIED'))}</td><td><a href=\"{html.escape(ev['url'])}\">source</a></td></tr>" for ev in events)
-page = (f'<!-- wp:paragraph -->\n<p>Upcoming events that the companies we cover have announced themselves: resource updates, studies, construction milestones, first production, deal closings. Listed {len(events)} events from today; updated {today.isoformat()}.</p>\n<!-- /wp:paragraph -->\n'
+page = (f'<!-- wp:paragraph -->\n<p>Upcoming events that the Metals Investor Forum 2027 companies have announced themselves: resource updates, studies, construction milestones, first production. Listed {len(events)} events from today; updated {today.isoformat()}.</p>\n<!-- /wp:paragraph -->\n'
         '<!-- wp:group {"layout":{"type":"default"}} -->\n<div class="wp-block-group"><!-- wp:paragraph -->\n<p><strong>Add these events to your calendar.</strong> The calendar updates itself when we add or change an event. Each event sits on the first day of the announced window.</p>\n<!-- /wp:paragraph -->\n'
         '<!-- wp:buttons -->\n<div class="wp-block-buttons">'
         '<!-- wp:button {"backgroundColor":"theme-2","textColor":"theme-1"} -->\n<div class="wp-block-button"><a class="wp-block-button__link has-theme-1-color has-theme-2-background-color has-text-color has-background wp-element-button" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fraw.githubusercontent.com%2FVictorgm-ai%2Fmining-research%2Fmain%2Fdocs%2Fcatalysts.ics" target="_blank" rel="noreferrer noopener">Add to Google Calendar</a></div>\n<!-- /wp:button -->\n'
