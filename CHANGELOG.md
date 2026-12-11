@@ -2,6 +2,9 @@
 
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
+## 2026-12-11
+- README: removed links to offline pages (map, portfolio), renamed the explorer to "Compare companies", listed the calendar files, noted the PDFs are the Dec 6 version.
+
 ## 2026-12-10
 - Catalyst updates from releases Dec 7-9: Endurance (Q1 2027 resource update, 2027 PEA), Bunker Hill (Red Mountain results pending), Thesis (feasibility study 2027), Sirios, Honey Badger (Q1 2027 resource with germanium), Azimut, White Gold.
 - Talisker: Bralorne PEA marked completed (published Sep 21 2026).
