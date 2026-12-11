@@ -16,7 +16,6 @@ By [Víctor González, FMVA](https://www.linkedin.com/in/victorgmondragon/) · V
 | `web_page.py` | Builds the website page for a company from its facts folder. |
 | `tools/check_facts.py` | Checks that every figure has a dated source; runs automatically on every change. |
 | `docs/DATA_DICTIONARY.md` | What each file and column means. |
-| `profiles/` | One-page PDF profile per company (version of Dec 6, 2026; the website has the latest). |
 | `docs/project_locations.csv` | Project coordinates, with the document each comes from. |
 | `docs/catalysts.csv`, `docs/catalysts.ics` | Company-announced upcoming events; the .ics file can be added to Google, Apple or Outlook calendars. |
 | `tools/calendar.py` | Builds the catalyst calendar from each company's `next.csv`. |

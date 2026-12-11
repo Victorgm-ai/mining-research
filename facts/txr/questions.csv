@@ -1,4 +1,0 @@
-question,fact_reference,source,checked_on
-"Q3 AISC was US$1,803/oz against 2026 guidance of US$2,000–2,100. Which Q3 cost drivers are expected to carry into 2027?",headline.csv: aisc; study.csv: Cost guidance,Torex Q3 2026 results (2026-11-04) | https://torex.com/torex-resources-reports-q3-2026-results-17798/,2026-12-08
-About US$270.8M of the US$350M 2026 capital-return target was returned by Sep 30. How will the remaining ~US$79M be split between dividends and buybacks? (my arithmetic),headline.csv: return,Torex Q3 2026 results (2026-11-04) | https://torex.com/torex-resources-reports-q3-2026-results-17798/,2026-12-08
-"What would the early-2028 plant expansion decision depend on, and how does it relate to the 2027 debottlenecking?",next.csv: Early 2028; 2027,Torex Q3 2026 results (2026-11-04) | https://torex.com/torex-resources-reports-q3-2026-results-17798/,2026-12-08

@@ -3,6 +3,7 @@
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
 ## 2026-12-11
+- 2026-12-11: Removed the 8 Mexico companies' facts folders (now private) and the Dec 6 PDF profiles (superseded by the website pages). Both remain in release v2026.12.
 - README: removed links to offline pages (map, portfolio), renamed the explorer to "Compare companies", listed the calendar files, noted the PDFs are the Dec 6 version.
 
 ## 2026-12-10
