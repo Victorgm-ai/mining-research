@@ -2,6 +2,7 @@
 
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
+- 2026-12-12: Website: new VRIC 2027 section (/vric-2027/) listing 36 profiled exhibitors by booth, with 6 new profiles (Bullfrog Gold, Westward Gold, Headwater Gold, Arizona Gold & Silver, Alaska Silver, U.S. GoldMining); added to the menu.
 - 2026-12-12: Amarc: DUKE JV election resolved (Amarc did not fund; diluted to 38.22%, per its Nov 26 MD&A); page and facts updated.
 - 2026-12-12: Website: Mexico section (/mexico/) public again, now with 9 profiles (Heliostar Metals added); linked from More companies. Mexico facts files stay in the private repo, and the calendar still leaves Mexico out.
 - 2026-12-12: Added 6 US juniors exhibiting at VRIC 2027 to More companies: Dakota Gold, Gunnison Copper, International Tower Hill, Lahontan Gold, Nevada King Gold, Tectonic Metals.
