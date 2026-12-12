@@ -2,6 +2,7 @@
 
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
+- 2026-12-12: Website: Mexico section (/mexico/) public again, now with 9 profiles (Heliostar Metals added); linked from More companies. Mexico facts files stay in the private repo, and the calendar still leaves Mexico out.
 - 2026-12-12: Added 6 US juniors exhibiting at VRIC 2027 to More companies: Dakota Gold, Gunnison Copper, International Tower Hill, Lahontan Gold, Nevada King Gold, Tectonic Metals.
 - 2026-12-12: Website: new More companies section (/more-companies/) with 11 profiles researched outside the Forum list: Apollo Silver, Atlas Salt, Brixton Metals, Cascade Copper, Eminent Gold, Fitzroy Minerals, Generation Uranium, Grande Portage, Nine Mile Metals, Silver Hammer Mining, Skeena Resources. Added to the menu.
 ## 2026-12-11
