@@ -2,6 +2,7 @@
 
 Every published change to the data, newest first. Corrections are also listed on the website at [victorgmondragon.com/corrections](https://victorgmondragon.com/corrections/).
 
+- 2026-12-14: The site moved to its own address, https://juniorminingresearch.ca. Old victorgmondragon.com links forward automatically to the same page.
 - 2026-12-12: VRIC 2027: 6 more profiles (Omai Gold Mines, Newcore Gold, Outcrop Silver & Gold, Gold Terra Resource, Galleon Gold, Tier One Silver); the VRIC page now lists 54 exhibitors and All companies lists 76.
 - 2026-12-12: Website: new All companies page (/all-companies/), an A–Z list of all 70 profiles with ticker, section and VRIC booth, and a Request a company form (/request-a-company/); both added to the menu.
 - 2026-12-12: VRIC 2027: 6 more profiles (Scottie Resources, Klondike Gold, Fury Gold Mines, Westhaven Gold, Trailbreaker Resources, Rackla Metals); the VRIC page now lists 48 exhibitors.

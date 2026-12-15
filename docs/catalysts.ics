@@ -4,7 +4,7 @@ PRODID:-//Junior Mining Research//Catalysts//EN
 X-WR-CALNAME:Junior mining catalysts
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:aumb-20261001-0@victorgmondragon.com
+UID:aumb-20261001-0@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
@@ -13,7 +13,7 @@ DESCRIPTION:Window in progress\; completion NOT VERIFIED. Company target\; not p
 URL:https://www.stockwatch.com/News/Item/Z-C!AUMB-3824333/C/AUMB
 END:VEVENT
 BEGIN:VEVENT
-UID:pgld-20261001-1@victorgmondragon.com
+UID:pgld-20261001-1@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
@@ -22,7 +22,7 @@ DESCRIPTION:Window in progress\; completion NOT VERIFIED. Not published at check
 URL:https://www.placera.se/pressmeddelanden/p2-gold-inc-common-shares-p2-gold-car-body-zone-metallurgy-and-drill-results-support-plans-to-accelerate-mining-and-cash-flow-gabbs-project-update-20260825
 END:VEVENT
 BEGIN:VEVENT
-UID:azm-20261130-2@victorgmondragon.com
+UID:azm-20261130-2@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
@@ -31,7 +31,7 @@ DESCRIPTION:Window in progress\; completion NOT VERIFIED. Remaining drilling pla
 URL:https://www.bnnbloomberg.ca/press-releases/2026/11/30/azimut-starts-7000-metre-drilling-program-at-wabamisk
 END:VEVENT
 BEGIN:VEVENT
-UID:bnkr-20261201-3@victorgmondragon.com
+UID:bnkr-20261201-3@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
@@ -40,7 +40,7 @@ DESCRIPTION:Window in progress\; completion NOT VERIFIED. Company definition of 
 URL:https://bunkerhillmining.com/news-and-media/news-releases/bunker-hill-ships-first-concentrate-to-trail-smelter-and-announces-drawdown-of-standby-facility
 END:VEVENT
 BEGIN:VEVENT
-UID:byn-20270101-4@victorgmondragon.com
+UID:byn-20270101-4@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -49,7 +49,7 @@ DESCRIPTION:Company target.  Source: https://www.newswire.com/news/banyan-gold-a
 URL:https://www.newswire.com/news/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project
 END:VEVENT
 BEGIN:VEVENT
-UID:azm-20270101-5@victorgmondragon.com
+UID:azm-20270101-5@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -58,7 +58,7 @@ DESCRIPTION:Company target. 'Winter 2027' encoded as Jan–Mar. Source: https://
 URL:https://www.bnnbloomberg.ca/press-releases/2026/11/30/azimut-starts-7000-metre-drilling-program-at-wabamisk
 END:VEVENT
 BEGIN:VEVENT
-UID:edg-20270101-6@victorgmondragon.com
+UID:edg-20270101-6@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -67,7 +67,7 @@ DESCRIPTION:Company expectation.  Source: https://stockhouse.com/news/press-rele
 URL:https://stockhouse.com/news/press-releases/2026/12/09/endurance-gold-reports-a-new-discovery-of-the-offset-zone-5-18-gpt-gold-0-24
 END:VEVENT
 BEGIN:VEVENT
-UID:gtc-20270101-7@victorgmondragon.com
+UID:gtc-20270101-7@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -76,7 +76,7 @@ DESCRIPTION:Company target.  Source: https://investingnews.com/getty-drills-141m
 URL:https://investingnews.com/getty-drills-141m-of-0-50-cu-from-26m-depth-at-getty-south/
 END:VEVENT
 BEGIN:VEVENT
-UID:tuf-20270101-8@victorgmondragon.com
+UID:tuf-20270101-8@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -85,7 +85,7 @@ DESCRIPTION:Company target. Recovery and payability of germanium and indium not 
 URL:https://stockhouse.com/news/press-releases/2026/12/08/honey-badger-silver-confirms-the-pc-silver-mine-contains-high-grade-germanium
 END:VEVENT
 BEGIN:VEVENT
-UID:kdk-20270101-9@victorgmondragon.com
+UID:kdk-20270101-9@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -94,7 +94,7 @@ DESCRIPTION:Company target. Exact date not announced. Source: https://www.stockw
 URL:https://www.stockwatch.com/News/Item/Z-C!KDK-3777423/C/KDK
 END:VEVENT
 BEGIN:VEVENT
-UID:pgld-20270101-10@victorgmondragon.com
+UID:pgld-20270101-10@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -103,7 +103,7 @@ DESCRIPTION:Company target. Built on the updated resource\; permitting remains t
 URL:https://www.placera.se/pressmeddelanden/p2-gold-inc-common-shares-p2-gold-car-body-zone-metallurgy-and-drill-results-support-plans-to-accelerate-mining-and-cash-flow-gabbs-project-update-20260825
 END:VEVENT
 BEGIN:VEVENT
-UID:soi-20270101-11@victorgmondragon.com
+UID:soi-20270101-11@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -112,7 +112,7 @@ DESCRIPTION:Company target. Targets being designed from the updated geological m
 URL:https://www.bnnbloomberg.ca/press-releases/2026/12/08/sirios-intersects-15511-gt-au-over-29-m-and-2936-gt-au-over-12-m-at-its-cheechoo-gold-project/
 END:VEVENT
 BEGIN:VEVENT
-UID:smn-20270101-12@victorgmondragon.com
+UID:smn-20270101-12@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -121,7 +121,7 @@ DESCRIPTION:Company target. Exact date not announced. Source: https://resourcewo
 URL:https://resourceworld.com/?p=104139
 END:VEVENT
 BEGIN:VEVENT
-UID:tsk-20270101-13@victorgmondragon.com
+UID:tsk-20270101-13@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -130,7 +130,7 @@ DESCRIPTION:Company target.  Source: https://www.bnnbloomberg.ca/press-releases/
 URL:https://www.bnnbloomberg.ca/press-releases/2026/09/14/talisker-provides-2026-operational-update/
 END:VEVENT
 BEGIN:VEVENT
-UID:aumb-20270101-14@victorgmondragon.com
+UID:aumb-20270101-14@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -139,7 +139,7 @@ DESCRIPTION:Company target. Stated in the Feb 2026 PEA release\; no production d
 URL:https://www.barchart.com/story/news/126473/1911-gold-delivers-positive-pea-for-true-north-highlighting-robust-economics-with-low-capital-intensity-and-high-returns
 END:VEVENT
 BEGIN:VEVENT
-UID:soi-20270101-15@victorgmondragon.com
+UID:soi-20270101-15@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -148,7 +148,7 @@ DESCRIPTION:Company target. Depends on the updated resource estimate. Source: ht
 URL:https://www.barchart.com/story/news/1088598/sirios-announces-its-fully-funded-2026-exploration-program
 END:VEVENT
 BEGIN:VEVENT
-UID:byn-20270101-16@victorgmondragon.com
+UID:byn-20270101-16@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -157,7 +157,7 @@ DESCRIPTION:Company target.  Source: https://www.newswire.com/news/banyan-gold-a
 URL:https://www.newswire.com/news/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project
 END:VEVENT
 BEGIN:VEVENT
-UID:edg-20270101-17@victorgmondragon.com
+UID:edg-20270101-17@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -166,7 +166,7 @@ DESCRIPTION:Company target. Stated as a goal\; no month given. Source: https://s
 URL:https://stockhouse.com/news/press-releases/2026/12/09/endurance-gold-reports-a-new-discovery-of-the-offset-zone-5-18-gpt-gold-0-24
 END:VEVENT
 BEGIN:VEVENT
-UID:gtc-20270101-18@victorgmondragon.com
+UID:gtc-20270101-18@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -175,7 +175,7 @@ DESCRIPTION:Company target. Company objective\; exact timing not announced. Sour
 URL:https://www.newsfilecorp.com/release/314136/
 END:VEVENT
 BEGIN:VEVENT
-UID:sum-20270101-19@victorgmondragon.com
+UID:sum-20270101-19@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -184,7 +184,7 @@ DESCRIPTION:Company expectation\; conditional. Depends on the operators' constru
 URL:https://www.bnnbloomberg.ca/press-releases/2026/07/06/summit-royalties-completes-acquisition-of-star-royalties-and-provides-corporate-update/
 END:VEVENT
 BEGIN:VEVENT
-UID:tau-20270101-20@victorgmondragon.com
+UID:tau-20270101-20@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
@@ -193,7 +193,7 @@ DESCRIPTION:Company target. Environmental assessment continues in parallel. Sour
 URL:https://stockhouse.com/news/press-releases/2026/12/09/thesis-gold-silver-completes-7-911-metre-lawyers-ranch-feasibility-drill-program
 END:VEVENT
 BEGIN:VEVENT
-UID:soi-20270110-21@victorgmondragon.com
+UID:soi-20270110-21@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
@@ -202,7 +202,7 @@ DESCRIPTION:Company target. Exact date not announced. Source: https://investingn
 URL:https://investingnews.com/sirios-continues-to-expand-gold-mineralization-at-cheechoo-with-an-intercept-of-1-09-g-t-au-over-70-5-m/
 END:VEVENT
 BEGIN:VEVENT
-UID:byn-20270114-22@victorgmondragon.com
+UID:byn-20270114-22@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
@@ -211,7 +211,7 @@ DESCRIPTION:Company target. Deadline is my arithmetic (Nov 30 + 45 days). Source
 URL:https://www.newswire.com/news/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project
 END:VEVENT
 BEGIN:VEVENT
-UID:edg-20270320-23@victorgmondragon.com
+UID:edg-20270320-23@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
@@ -220,7 +220,7 @@ DESCRIPTION:Company target.  Source: https://stockhouse.com/news/press-releases/
 URL:https://stockhouse.com/news/press-releases/2026/12/09/endurance-gold-reports-a-new-discovery-of-the-offset-zone-5-18-gpt-gold-0-24
 END:VEVENT
 BEGIN:VEVENT
-UID:azm-20270621-24@victorgmondragon.com
+UID:azm-20270621-24@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270622
@@ -229,7 +229,7 @@ DESCRIPTION:Company target. Survey run under the SOQUEM alliance. Source: https:
 URL:https://www.globenewswire.com/news-release/2026/12/08/3417029/0/en/azimut-and-soquem-to-start-a-7-400-line-kilometre-heliborne-geophysical-survey-on-the-northern-nickel-corridor-project.html
 END:VEVENT
 BEGIN:VEVENT
-UID:byn-20270901-25@victorgmondragon.com
+UID:byn-20270901-25@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
@@ -238,7 +238,7 @@ DESCRIPTION:Company target.  Source: https://www.newswire.com/news/banyan-gold-a
 URL:https://www.newswire.com/news/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project
 END:VEVENT
 BEGIN:VEVENT
-UID:tuf-20270901-26@victorgmondragon.com
+UID:tuf-20270901-26@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
@@ -247,7 +247,7 @@ DESCRIPTION:Company target. Subject to engineering\, capital allocation\, permit
 URL:https://investingnews.com/honey-badger-silver-receives-positive-mill-restart-assessment-for-pc-silver-mine/
 END:VEVENT
 BEGIN:VEVENT
-UID:byn-20280101-27@victorgmondragon.com
+UID:byn-20280101-27@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
@@ -256,7 +256,7 @@ DESCRIPTION:Company target. PEA is preliminary\; about 46% of mine-plan tonnes a
 URL:https://www.newswire.com/news/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project
 END:VEVENT
 BEGIN:VEVENT
-UID:mfg-20280101-28@victorgmondragon.com
+UID:mfg-20280101-28@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
@@ -265,7 +265,7 @@ DESCRIPTION:Company target. 'As early as 2028'\; permitting outcome NOT VERIFIED
 URL:https://finviz.com/news/412957/mayfair-golds-fenn-gib-gold-project-designated-under-ontarios-one-project-one-process-streamlined-permitting-framework
 END:VEVENT
 BEGIN:VEVENT
-UID:mfg-20280101-29@victorgmondragon.com
+UID:mfg-20280101-29@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20280101
 DTEND;VALUE=DATE:20280102
@@ -274,7 +274,7 @@ DESCRIPTION:Company target. Depends on permits and financing\; no construction d
 URL:https://www.barchart.com/story/news/2180913/mayfair-gold-continues-to-build-project-team-with-addition-of-director-of-projects
 END:VEVENT
 BEGIN:VEVENT
-UID:tuf-20280701-30@victorgmondragon.com
+UID:tuf-20280701-30@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20280701
 DTEND;VALUE=DATE:20280702
@@ -283,7 +283,7 @@ DESCRIPTION:Company target. Subject to supporting infrastructure\; not a product
 URL:https://investingnews.com/honey-badger-silver-receives-positive-mill-restart-assessment-for-pc-silver-mine/
 END:VEVENT
 BEGIN:VEVENT
-UID:mfg-20300101-31@victorgmondragon.com
+UID:mfg-20300101-31@juniorminingresearch.ca
 DTSTAMP:20261212T232553Z
 DTSTART;VALUE=DATE:20300101
 DTEND;VALUE=DATE:20300102

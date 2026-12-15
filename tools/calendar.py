@@ -53,7 +53,7 @@ ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Junior Mining Research//Cata
 for i, ev in enumerate(events):
     d0 = ev["start"].replace("-", "")
     d1 = (datetime.date.fromisoformat(ev["start"]) + datetime.timedelta(days=1)).strftime("%Y%m%d")
-    ics += ["BEGIN:VEVENT", f"UID:{ev['code']}-{d0}-{i}@victorgmondragon.com", f"DTSTAMP:{stamp}",
+    ics += ["BEGIN:VEVENT", f"UID:{ev['code']}-{d0}-{i}@juniorminingresearch.ca", f"DTSTAMP:{stamp}",
             f"DTSTART;VALUE=DATE:{d0}", f"DTEND;VALUE=DATE:{d1}",
             "SUMMARY:" + esc(f"{ev['name']}: {ev['catalyst']} ({ev['when']} window)"),
             "DESCRIPTION:" + esc(f"{ev['status']}. {ev['conditions']} Source: {ev['url']} Independent research; not investment advice."),

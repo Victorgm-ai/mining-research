@@ -8,7 +8,7 @@ for p in (ROOT / "facts").glob("*/*.csv"):
         urls.setdefault(u.split("#")[0], set()).add(p.parent.name)
 bad = []
 for u, codes in sorted(urls.items()):
-    req = urllib.request.Request(u, method="GET", headers={"User-Agent": "Mozilla/5.0 (link check; victorgmondragon.com)"})
+    req = urllib.request.Request(u, method="GET", headers={"User-Agent": "Mozilla/5.0 (link check; juniorminingresearch.ca)"})
     try:
         with urllib.request.urlopen(req, timeout=25) as r:
             code = r.status

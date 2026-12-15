@@ -4,7 +4,7 @@
 
 Independent research on 26 junior mining companies presenting at the **Metals Investor Forum** (Vancouver, January 22–23, 2027). Each company gets a one-page profile built only from what the company has filed or published, with a source and a date next to every figure.
 
-**Read it on the website:** [Companies](https://victorgmondragon.com/mif-2027/) · [Compare companies](https://victorgmondragon.com/mif-2027/explorer/) · [Catalyst calendar](https://victorgmondragon.com/calendar/) · [Methodology](https://victorgmondragon.com/methodology/) · [Corrections](https://victorgmondragon.com/corrections/)
+**Read it on the website:** [Companies](https://juniorminingresearch.ca/mif-2027/) · [Compare companies](https://juniorminingresearch.ca/mif-2027/explorer/) · [Catalyst calendar](https://juniorminingresearch.ca/calendar/) · [Methodology](https://juniorminingresearch.ca/methodology/) · [Corrections](https://juniorminingresearch.ca/corrections/)
 
 By [Víctor González, FMVA](https://www.linkedin.com/in/victorgmondragon/) · Vancouver. Personal research, not investment advice.
 
