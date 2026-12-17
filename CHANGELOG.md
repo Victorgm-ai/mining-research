@@ -2,6 +2,7 @@
 
 Every published change to the data, newest first. Corrections are also listed on the website at [juniorminingresearch.ca/corrections](https://juniorminingresearch.ca/corrections/).
 
+- 2026-12-16: Site redesign for the January events: one sticky header with the menu on every page (the home page menu was hidden), wider reading layout, company tables become labelled cards on phones, chart dates shown under each bar, clearer source links, stronger contrast and keyboard focus, fuller footer. No figures or sources changed.
 - 2026-12-14: Contango guidance now stated on one basis (AuEq); Freegold resource tonnages marked NOT VERIFIED (trade press); catalyst dates that were really check dates removed (Contango, Freegold, Outcrop, Rackla, Scottie, Alaska Silver).
 - 2026-12-14: Correction, Fury Gold Mines: Eau Claire Inferred resource is 512 koz at 6.04 g/t (Sep 2 2025 PEA release), not 723 koz; the NPV now states its US$2,400 gold basis. Scottie Resources: two study figures sourced only to trade press are now marked NOT VERIFIED.
 - 2026-12-14: The site moved to its own address, https://juniorminingresearch.ca. Old victorgmondragon.com links forward automatically to the same page.
