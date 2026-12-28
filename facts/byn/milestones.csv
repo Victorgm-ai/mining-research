@@ -1,5 +1,5 @@
-when,what
-Jan 2027,"Drilling resumes; 120,000 m planned for 2027 (100,000 m at AurMac)"
-2027,Start of Yukon environmental assessment (YESAB)
-Fall 2027,Next resource update
-2028,Prefeasibility study
+when,what,status,source,source_date
+Jan 2027,"Drilling resumes; 120,000 m planned for 2027 (100,000 m at AurMac)",Company target,"PEA release Nov 30 2026 | https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/",2026-11-30
+2027,Start of Yukon environmental assessment (YESAB),Company target,"PEA release Nov 30 2026 | https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/",2026-11-30
+Fall 2027,Next resource update,Company target,"PEA release Nov 30 2026 | https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/",2026-11-30
+2028,Prefeasibility study,Company target,"PEA release Nov 30 2026 | https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/",2026-11-30

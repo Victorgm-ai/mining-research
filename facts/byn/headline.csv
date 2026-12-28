@@ -1,5 +1,6 @@
 key,value,label,source
-resource,8.6 Moz,"gold resource: 3.64 Moz Indicated at 0.68 g/t + 4.98 Moz Inferred at 0.58 g/t","Technical report, effective May 15 2026"
-npv,C$3.3B,"after-tax NPV (5%) at US$3,600 gold; 27% IRR","PEA, Nov 30 2026"
-production,202 koz,"gold a year life-of-mine average, 27-year life","PEA, Nov 30 2026"
-funding,~C$100.8M,"gross raised in two 2026 financings (May and Sep); company says funded through 2028","Company releases May 6 and Sep 29 2026"
+resource,8.624 Moz,"pit-constrained gold resource: 3.639 Moz Indicated at 0.68 g/t + 4.985 Moz Inferred at 0.58 g/t (0.30 g/t Au cutoff; sum of categories; Inferred is not a reserve)","Company resource filing release, Table 1 (effective May 15 2026) | https://banyangold.com/news-releases/banyan-gold-files-technical-report-for-aurmac-project-yukon-canada/"
+npv,C$3.3B,"PEA projected after-tax NPV (5%) at US$3,600/oz gold; 27% IRR; about 46% of mine-plan tonnes are Inferred","PEA release, Nov 30 2026 | https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/"
+production,202 koz,"PEA projected gold production per year, life-of-mine average over 27 years; about 46% of mine-plan tonnes are Inferred","PEA release, Nov 30 2026 | https://banyangold.com/news-releases/banyan-gold-announces-preliminary-economic-assessment-for-its-aurmac-project-yukon/"
+funding,~C$100.8M,gross raised in two 2026 financings (May and Sep); Sep 29 release reports management expectation of advancing AurMac and Nitra through 2028,Company closing releases May 6 and Sep 29 2026 | https://banyangold.com/news-releases/banyan-gold-announces-closing-of-46-5-million-private-placement/ | https://banyangold.com/news-releases/banyan-gold-closes-54-3-million-financing/
+cash,C$57.4M,"cash and cash equivalents at Jun 30 2026, before the Sep C$54.3M financing","Q3 FY2026 interim financial statements, p. 3 (company-hosted); C$57,435,752 as filed | https://wp-banyangold-2026.tor1.cdn.digitaloceanspaces.com/media/2026/08/BanyanGoldCorp.-FS-June-30-2026.pdf"
