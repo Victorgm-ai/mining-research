@@ -2,7 +2,7 @@
 
 ![Cover](docs/cover.png)
 
-Independent research on 26 junior mining companies presenting at the **Metals Investor Forum** (Vancouver, January 22–23, 2027). Each company gets a one-page profile built only from what the company has filed or published, with a source and a date next to every figure.
+Independent research on junior mining companies. This repository provides detailed sourced facts for 26 companies covered for the **Metals Investor Forum** (Vancouver, January 22–23, 2027), plus an [event coverage directory of 67 distinct companies](docs/EVENT_COVERAGE.md) across MIF, VRIC and AME Roundup. The other 41 have existing website profiles but no detailed datasets in this repository.
 
 **Read it on the website:** [Home](https://juniorminingresearch.ca/) · [All companies](https://juniorminingresearch.ca/all-companies/) · [Industry news](https://juniorminingresearch.ca/industry-news/) · [Companies](https://juniorminingresearch.ca/mif-2027/) · [Compare companies](https://juniorminingresearch.ca/mif-2027/explorer/) · [Catalyst calendar](https://juniorminingresearch.ca/calendar/) · [Methodology](https://juniorminingresearch.ca/methodology/) · [Corrections](https://juniorminingresearch.ca/corrections/)
 
@@ -12,7 +12,8 @@ By [Víctor González, FMVA](https://www.linkedin.com/in/victorgmondragon/) · V
 
 | Folder | Contents |
 |---|---|
-| `facts/<code>/` | The data behind each profile, as CSV files: key numbers, study facts, milestones, questions for management and sources. Every figure has a source and a date. |
+| [`docs/EVENT_COVERAGE.md`](docs/EVENT_COVERAGE.md) | Directory of 67 event-covered companies, with tickers, profile links, website modification dates, and public dataset availability. |
+| `facts/<code>/` | The data behind each of the 26 MIF profiles, as CSV files: key numbers, study facts, milestones, questions for management and sources. Every figure has a source and a date. |
 | `web_page.py` | Builds the website page for a company from its facts folder. |
 | `tools/check_facts.py` | Checks that every figure has a dated source; runs automatically on every change. |
 | `docs/DATA_DICTIONARY.md` | What each file and column means. |
@@ -38,7 +39,9 @@ Junior Mining Research (2026). *Metals Investor Forum 2027: sourced company prof
 - **Plans are not results:** a term sheet is not a closed deal, drilled width is not true width, and Indicated and Inferred resources are kept separate.
 - **Disclosure:** I hold no shares of the companies profiled here.
 
-## Coverage
+## Detailed data coverage (26 MIF companies)
+
+For all 67 event-covered companies, see the [event coverage directory](docs/EVENT_COVERAGE.md). Inclusion in the directory does not indicate confirmed event attendance or extend the scope of the detailed datasets, downloadable catalyst feed or the disclosure above.
 
 | Code | Company | Ticker |
 |---|---|---|
@@ -71,7 +74,7 @@ Junior Mining Research (2026). *Metals Investor Forum 2027: sourced company prof
 
 ## What's next
 
-- More companies from other events, including US juniors.
+- Maintain the event coverage directory and review future detailed dataset expansions separately.
 - 3D district maps of the covered projects (Toodoggone and Bridge River in BC first). Locations come from BC government assessment reports.
 - Generating the website and PDFs directly from these facts files, so a correction only needs to be made once.
 
