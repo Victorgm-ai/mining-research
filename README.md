@@ -1,6 +1,6 @@
 # Junior mining research: sourced company profiles
 
-![Cover](docs/cover.png)
+![Junior Mining Research: 67 companies across MIF, VRIC and AME Roundup in Vancouver, January 2027; 26 detailed datasets and 41 website-only profiles](docs/cover.png)
 
 Independent, source-based research on junior mining companies, with conference preparation, company profiles, and tools for comparing projects. The research is free to read and is not investment advice.
 
